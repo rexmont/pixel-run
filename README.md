@@ -19,7 +19,7 @@ Start with one of 30 recipes or build your own rule. You can keep the controller
 
 ## Free and Supporter editions
 
-Both editions include every trigger, condition, action, and recipe.
+Both editions include all basic actions, triggers, conditions, and built-in recipes. Supporter adds advanced actions such as controller deadzones, CPU and GPU speed limits, and shell commands.
 
 | Edition | Saved rules | Price |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ If you already support Pixel Guide on Patreon, your paid membership covers both 
 
 ## Install on AYN Thor
 
-Pixel Run v1.0 supports the **AYN Thor on stock firmware**.
+Pixel Run supports the **AYN Thor on stock firmware**.
 
 - **Free** — Download the APK from [GitHub Releases](https://github.com/rexmont/pixel-run/releases/latest).
 - **Supporter** — Install the APK from your welcome note, then sign in with Patreon or enter your Creem license key.
