@@ -2,7 +2,7 @@
   <a href="https://pixelrun.app/"><img src="assets/pixel-run.svg" alt="Pixel Run" width="100%"></a>
 </h1>
 
-<p align="center">Pixel Run automates screen, audio, and controller settings on the AYN Thor.</p>
+<p align="center">Automate your Android handheld with rules that adapt to how you play.</p>
 
 <h3 align="center">Get Supporter Edition</h3>
 
@@ -23,14 +23,14 @@ Both editions include every trigger, condition, action, and recipe.
 
 | Edition | Saved rules | Price |
 | --- | --- | --- |
-| Free | 1 | Free |
+| Free | 2 | Free |
 | Supporter | Unlimited | From $3/month on Patreon or $19 once for Pixel Run 1.x |
 
 If you already support Pixel Guide on Patreon, your paid membership covers both apps.
 
 ## Install on AYN Thor
 
-This beta supports **AYN Thor on stock firmware**.
+Pixel Run v1.0 supports the **AYN Thor on stock firmware**.
 
 - **Free** — Download the APK from [GitHub Releases](https://github.com/rexmont/pixel-run/releases/latest).
 - **Supporter** — Install the APK from your welcome note, then sign in with Patreon or enter your Creem license key.
