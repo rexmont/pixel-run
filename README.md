@@ -4,10 +4,13 @@
 
 <p align="center">Pixel Run automates screen, audio, and controller settings on the AYN Thor.</p>
 
+<h3 align="center">Get Supporter Edition</h3>
+
 <p align="center">
-  <a href="https://github.com/rexmont/pixel-run/releases/latest"><img src="assets/free.svg" alt="Download Free Edition"></a>
   <a href="https://www.patreon.com/pixelguide?utm_source=pixelrun&amp;utm_medium=github&amp;utm_campaign=join"><img src="assets/patreon.svg" alt="Join Pixel Guide on Patreon for both apps"></a>
   <a href="https://www.creem.io/product/prod_7UR5fobj3PRL0vhAVGqHDx"><img src="assets/creem.svg" alt="Buy Pixel Run Supporter Edition on Creem"></a>
+  <br>
+  or <a href="https://github.com/rexmont/pixel-run/releases/latest">download Free Edition</a>
 </p>
 
 ## How it works
